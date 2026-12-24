@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f28b38">
+<title>서우연 — 여우수인 프로필</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap');
+:root{
+  --ink:#542d20; --muted:#94634a; --orange:#ef8739; --deep:#b94e25;
+  --cream:#fff3df; --paper:#fffaf1; --peach:#ffd5ad; --line:#f0c49d;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--ink);
+  font-family:'Gowun Dodum',sans-serif;
+  background:
+    radial-gradient(circle at 8% 8%,#ffd8ad 0 8%,transparent 28%),
+    radial-gradient(circle at 95% 85%,#f6c28f 0 5%,transparent 25%),
+    linear-gradient(145deg,#f6a65f,#f8c18c 48%,#ffe0b8);
+  padding:22px 14px 40px;
+}
+button{font:inherit}
+.page{width:min(100%,480px);margin:0 auto}
+.topline{display:flex;justify-content:space-between;align-items:center;margin:2px 5px 13px;color:#713c25;font-size:12px;letter-spacing:2px}
+.topline span:last-child{font-size:18px;letter-spacing:0}
+.card{
+  overflow:hidden; border:1px solid rgba(255,255,255,.75); border-radius:28px;
+  background:rgba(255,250,241,.94); box-shadow:0 18px 45px rgba(115,54,24,.2);
+}
+.hero{position:relative;background:linear-gradient(135deg,#f7a45d,#e97736);padding:17px 17px 0}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.28);border-radius:50%;pointer-events:none}
+.hero:before{width:230px;height:230px;right:-85px;top:-95px}
+.hero:after{width:170px;height:170px;left:-95px;bottom:5px}
+.hero-head{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;color:#fff8ec}
+.tag{border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:6px 11px;font-size:11px;letter-spacing:1px}
+.spark{font-size:22px}
+.portrait-wrap{position:relative;z-index:1;margin:17px auto 0;width:100%;height:310px;overflow:hidden;border-radius:21px 21px 0 0;background:linear-gradient(180deg,rgba(255,235,207,.25),rgba(112,45,18,.15))}
+.portrait-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.nameplate{position:relative;z-index:2;margin:-34px 17px 0;padding:15px 18px 14px;border-radius:18px;background:var(--paper);box-shadow:0 8px 22px rgba(111,57,28,.13)}
+.kicker{font-size:10px;letter-spacing:3px;color:#c16b37}
+h1{font:38px 'Jua',sans-serif;margin:4px 0 1px;letter-spacing:1px}
+.sub{font-size:12px;color:var(--muted)}
+.content{padding:18px}
+.intro{font-size:14px;line-height:1.8;margin:0 1px 17px;color:#704b38}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:17px}
+.stat{padding:12px 7px;text-align:center;border-radius:14px;background:#fff0dc;border:1px solid #f7d7b7}
+.stat small{display:block;color:#a36d4c;font-size:10px;margin-bottom:5px}
+.stat strong{font:16px 'Jua',sans-serif;color:#a94f27}
+.section-title{display:flex;align-items:center;gap:8px;font:18px 'Jua',sans-serif;margin:18px 0 10px}
+.section-title:after{content:"";height:1px;flex:1;background:var(--line)}
+.traits{display:flex;flex-wrap:wrap;gap:7px}
+.trait{padding:7px 11px;border-radius:99px;background:#fff4e6;border:1px solid #f1d2b3;color:#94502f;font-size:12px}
+.quote{margin:16px 0;padding:14px 15px;border-left:3px solid var(--orange);border-radius:0 13px 13px 0;background:#fff3e4;font-size:13px;line-height:1.7;color:#815139}
+.secret{margin-top:20px;border:1px dashed #d88a55;border-radius:17px;background:#fff7ed;padding:14px}
+.secret-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.secret-title{font:16px 'Jua',sans-serif;color:#a84e28}
+.secret summary{list-style:none;border:0;border-radius:99px;padding:9px 13px;background:#c65b2d;color:#fff;font-size:12px;cursor:pointer;box-shadow:0 3px 0 #98401f;white-space:nowrap}
+.secret summary::-webkit-details-marker{display:none}
+.secret summary::after{content:" +"}
+.secret[open] summary::after{content:" −"}
+.secret-copy{font-size:12px;color:#a06c4d;margin:9px 0 0}
+.secret-reveal{margin-top:13px;padding:13px;border-radius:12px;background:#ffe7d0;color:#74381f;font-size:13px;line-height:1.8}
+.footer{display:flex;justify-content:space-between;align-items:center;padding:0 19px 18px;color:#b17b59;font-size:10px;letter-spacing:1px}
+.footer b{font:14px 'Jua',sans-serif;color:#c56a37}
+@media(max-width:380px){.portrait-wrap{height:270px}h1{font-size:34px}.content{padding:15px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="topline"><span>✦ THE FOX FILES / NO. 01</span><span>☼</span></div>
+  <article class="card">
+    <header class="hero">
+      <div class="hero-head"><span class="tag">CHARACTER PROFILE</span><span class="spark">✧ 🦊 ✧</span></div>
+      <div class="portrait-wrap">
+        <img src="https://i.ibb.co/bR6sBmDw/media-1797579762-1.png" alt="여우수인 서우연 캐릭터 일러스트">
+      </div>
+    </header>
+    <div class="nameplate">
+      <div class="kicker">A LITTLE FOX WITH A SECRET</div>
+      <h1>서우연</h1>
+      <div class="sub">SEO WOOYEON · 여우수인</div>
+    </div>
+    <section class="content">
+      <p class="intro">“어라, 들켰나? ……농담이야. 아마도?”<br>
+      능청스러운 웃음으로 사람을 홀리는 장난꾸러기 여우. 늘 여유롭고 가벼워 보이지만, 그 속을 전부 읽어내기는 어렵다.</p>
+
+      <div class="stats">
+        <div class="stat"><small>종족</small><strong>여우수인</strong></div>
+        <div class="stat"><small>성격</small><strong>능글맞음</strong></div>
+        <div class="stat"><small>특기</small><strong>장난치기</strong></div>
+      </div>
+
+      <h2 class="section-title">ABOUT HIM <span>✦</span></h2>
+      <div class="traits">
+        <span class="trait">#장난꾸러기</span><span class="trait">#능청스러움</span>
+        <span class="trait">#여우같은_눈치</span><span class="trait">#속을_알_수_없음</span>
+      </div>
+
+      <div class="quote">“그렇게 경계할 필요 없어. 난 그냥 네가 재밌을 뿐이거든?”</div>
+
+      <h2 class="section-title">ONE MORE THING</h2>
+      <details class="secret">
+        <summary class="secret-head">
+          <span class="secret-title">🔒 열람 제한 정보</span>
+        </summary>
+        <p class="secret-copy">주의: 본인 외 열람 금지. 우연에게 들키지 않도록.</p>
+        <div class="secret-reveal">
+          서우연은 이상할 정도로 <b>{{user}}</b>에게 집착적이다.<br>
+          평소의 장난스러운 태도와 달리, {{user}}와 관련된 일에는 유난히 예민하고 쉽게 물러서지 않는다.
+        </div>
+      </details>
+    </section>
+    <footer class="footer"><span>HANDLE WITH CARE · OR NOT</span><b>여우의 변덕</b></footer>
+  </article>
+</main>
+</body>
+</html>
